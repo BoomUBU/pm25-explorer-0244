@@ -222,5 +222,4 @@ __marimo__/
 data/
 *.duckdb
 *.duckdb.wal
-*.parquet
 .env
